@@ -110,6 +110,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
+      { rel: "alternate", type: "text/plain", title: "LLMs Context", href: "/llms.txt" },
       { rel: "stylesheet", href: appCss },
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg?v=sw4tv" },
       { rel: "icon", type: "image/png", sizes: "32x32", href: "/favicon-32.png?v=sw4tv" },
@@ -118,6 +119,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "alternate", type: "application/rss+xml", title: "SW4TV — Blog", href: "/rss.xml" },
     ],
     scripts: [
+      { type: "application/ld+json", children: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"SW4TV — IPTV Premium sem travar com +35.000 canais em 4K\",\"description\":\"SW4TV: IPTV premium de alta estabilidade com +35.000 canais, filmes, séries e futebol em 4K. Servidores CDN velozes, ativação imediata e suporte humano via WhatsApp. Teste grátis.\",\"url\":\"https://sw4tv.site/\",\"inLanguage\":\"pt-BR\",\"about\":{\"@type\":\"Thing\",\"name\":\"SW4TV\",\"description\":\"SW4TV: IPTV premium de alta estabilidade com +35.000 canais, filmes, séries e futebol em 4K. Servidores CDN velozes, ativação imediata e suporte humano via WhatsApp. Teste grátis.\"},\"speakable\":{\"@type\":\"SpeakableSpecification\",\"cssSelector\":[\"h1\",\"h2\",\"main p\"]}}" },
       { type: "application/ld+json", children: JSON.stringify(orgSchema) },
       { type: "application/ld+json", children: JSON.stringify(siteSchema) },
     ],
